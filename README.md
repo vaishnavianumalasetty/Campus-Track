@@ -14,11 +14,11 @@ Built as a group project. [Original repository](https://github.com/Gayathri-337/
 ### Student Dashboard
 ![Student dashboard](student-dashboard.png)
 ### Login
-![Login page](screenshots/login.png)
+![Login page](login.png)
 ### Search and Claim
-![Search and claim page](screenshots/search-claim.png)
+![Search and claim page](search-claim.png)
 ### Admin Dashboard
-![Admin dashboard](screenshots/admin-dashboard.png)
+![Admin dashboard](admin-dashboard.png)
 
 ## 🚀 Features
 ### 🎓 Student Portal
