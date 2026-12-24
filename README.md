@@ -14,7 +14,7 @@ Built as a group project. [Original repository](https://github.com/Gayathri-337/
 ### Student Dashboard
 ![Student dashboard](student-dashboard.png)
 ### Login
-![Login page](login.png)
+![Login page](login1.png)
 ### Search and Claim
 ![Search and claim page](search-claim.png)
 ### Admin Dashboard
