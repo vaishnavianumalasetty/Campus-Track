@@ -12,7 +12,7 @@ Built as a group project. [Original repository](https://github.com/Gayathri-337/
 
 ## 📸 Screenshots
 ### Student Dashboard
-![Student dashboard](screenshots/student-dashboard.png)
+![Student dashboard](student-dashboard.png)
 ### Login
 ![Login page](screenshots/login.png)
 ### Search and Claim
